@@ -1,0 +1,5 @@
+
+Customer Name: Lokesh
+Customer ID: td22028
+Units: 200
+Total Bill: Rs. 600
